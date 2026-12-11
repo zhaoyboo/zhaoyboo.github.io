@@ -65,7 +65,7 @@ p { margin: 0 0 12px; }
 .note { font-size: 0.85rem; color: var(--muted); margin-top: -8px; }
 
 /* Research cards */
-.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
 .card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 16px; }
 .card p { font-size: 0.9rem; color: var(--muted); margin: 0; line-height: 1.55; }
 
